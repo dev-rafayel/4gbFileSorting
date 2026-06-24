@@ -19,4 +19,4 @@ This repository introduces a classic **External Merge Sort** solution implemente
 * **Time Complexity:** $O(N \log N)$ where $N$ is the total number of integers.
 
 ## How to explore?
-Check out the source code in `main.c` to see the full implementation of the generator, chunk-sorter, and Min-Heap merging logic.# 4gbFileSorting
+Check out the source code in `main.c` to see the full implementation of the generator, chunk-sorter, and Min-Heap merging logic.

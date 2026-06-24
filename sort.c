@@ -5,7 +5,7 @@
 
 #define BUFFER_SIZE_MB 200
 #define INT_SIZE 4
-#define K 21 // 4 ГБ / 200 МБ = ~21 чанкf
+#define K 21 // 4 ГБ / 200 МБ = ~21 чанк
 
 typedef struct {
     int val;
